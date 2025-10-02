@@ -1,0 +1,60 @@
+*{
+    color: #ffffff;
+}
+
+body {
+    background-image: url('hatterem1.jpg');
+}
+
+body > div {
+    background-size: cover;
+    font-family: 'Arial', sans-serif;
+    background-color: #2f4f4e;
+    padding: 10px;
+    width: 600px;
+    display:  block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+body > div > .baloldal {
+    float: left;
+    text-align: left;
+    float: left ;
+}
+
+body > div > .jobboldal {
+    text-align: right;
+    margin: auto;
+    float: right;
+}
+
+body > #felsoFejlecReszSzoveg {
+    text-align: center;
+    text-size-adjust: 30px;
+}
+
+body > div > img {
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+body > div > .baloldal > img {
+padding-left: 20px;
+padding-right: 20px;
+}
+
+body > div > .jobboldal > img {
+padding-left: 20px;
+padding-right: 20px;
+float: right;
+}
+
+body > div > p {
+    float: left;
+    font-size: 20px;
+}
+
+p {
+    text-align: justify;
+}
